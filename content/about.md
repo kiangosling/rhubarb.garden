@@ -6,4 +6,3 @@ menus:
         parent: root
         weight: 1
 ---
-
