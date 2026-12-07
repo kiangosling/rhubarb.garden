@@ -7,4 +7,6 @@ menus:
         weight: 2
 ---
 
-blog index
+# UNDER CONSTRUCTION
+
+## ![](https://media.tenor.com/0Evm2buolMYAAAAj/clubpenguin-penguin.gif)
