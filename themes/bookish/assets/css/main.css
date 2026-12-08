@@ -238,3 +238,31 @@ p.drop-cap:first-child:first-letter {
     font-size: smaller;
     text-align: center;
 }
+
+hr {
+    border: none;
+    border-top: 1px solid var(--fg);
+}
+
+/* tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+  padding: 10px;
+  border: 1pt solid var(--fg);
+}
+
+/*QA table in RE-Thesis*/
+#re-thesis-bg-tbl {
+    table-layout: fixed;
+}
+
+#re-thesis-bg-tbl th, #re-thesis-bg-tbl td {
+    border: 1pt dotted var(--fg);
+}
+
+#re-thesis-bg-tbl th:nth-child(1) { width: 30%; text-align: center;}
+#re-thesis-bg-tbl th:nth-child(2) { width: 70%; }

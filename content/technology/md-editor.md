@@ -6,9 +6,9 @@ menus:
         parent: technology
 ---
 
-## Text Editors
+# Text Editors
 
-#### (Or: How I Learned to Stop Worrying and Just Learn Vim Bindings)
+### (Or: How I Learned to Stop Worrying and Just Learn Vim Bindings)
 
 ---
 

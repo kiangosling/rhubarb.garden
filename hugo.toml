@@ -2,3 +2,8 @@ baseURL = ''
 locale = 'en-us'
 title = 'rhubarb.garden'
 theme = 'bookish'
+
+# Add classes to blocks and titles directly in Markdown
+[markup.goldmark.parser.attribute]
+block = true
+title = true   # default; allows attributes on headings
