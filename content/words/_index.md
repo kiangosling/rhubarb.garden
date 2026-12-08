@@ -4,7 +4,7 @@ draft: false
 menus:
     main:
         parent: root
-        weight: 2
+        weight: 4
 ---
 
 # UNDER CONSTRUCTION

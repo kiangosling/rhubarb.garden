@@ -4,7 +4,7 @@ draft: false
 menus:
     main:
         parent: root
-        weight: 3
+        weight: 2
 ---
 
 This is where I talk about some of the more technical topics I am interested in, typically in software. You'll probably see me write about systems programming, self-hosting, various Linux stuff, cybersecurity things, et cetera. 
