@@ -16,25 +16,34 @@ Renders the tree of contents.
       {{/* Root of tree */}}
       {{- with index site.Menus $menuID }} {{/* If menu exists */}}
         {{/* pass currentpage.page as page and currentpage as menuentries? */}}
-        {{- partial "toc-walk.html" (dict "page" $page "menuEntries" . "isRoot" true) }}
+        {{- partial "toc-walk.html" (dict "page" $page "menuEntries" . "isRoot" true "parentNodeLineNum" 0) }}
       {{- end }}
     </nav>
 </div>
 
 {{- define "partials/toc-walk.html" }}
   {{- $isRoot := .isRoot}} {{/* isRoot passed as boolean */}}
-  <ul {{- if $isRoot}} class="root-ul"{{end}}>
+  {{- $parentNodeLineNum := .parentNodeLineNum}} {{/* number (index+1) of parent node in the previous ul */}}
+  {{- $numEntries := len .menuEntries}}
+  {{- $shiftDiff := sub $parentNodeLineNum $numEntries}} {{/* if greater than 0, shift the next ul down */}}
+  <ul {{- if $isRoot}} class="root-ul"{{end}}
+  {{- if compare.Gt $shiftDiff 0 }} style="margin-top: {{$shiftDiff}}lh" {{- end }}>
     {{- $page := .page }}
-    {{- $pathnode := dict }}
+    {{- $pathNode := dict }}
+    {{- $lineNum := 0 }} {{/* linenum of li item in ul */}}
+    {{- if compare.Gt $shiftDiff 0}} {{$lineNum = $shiftDiff}} {{- end}} {{/* change it to the shift difference if shifting took place */}}
+    {{- $pathNodeLineNum := -1 }} {{/* number (index+1) of li item in path, passed to children*/}}
     {{- range .menuEntries }}
       {{- $a_attrs := dict "class" ""}}
       {{- $li_attrs := dict "class" ""}}
+      {{- $lineNum = add $lineNum 1 }} {{/* have a running index of the current li element */}}
 
       {{/* Is in path? (ancestor or current) */}}
       {{- if or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) ($isRoot)}} {{/*imc = menuEntry matches current page, hmc = menu entry matches child of current page, ih = is /*/}}
-        {{- $a_attrs = merge $a_attrs (dict "class" "path-node") }} 
-        {{- $li_attrs = merge $li_attrs (dict "class" "path-node") }} 
-        {{- $pathnode = .}}
+        {{- $a_attrs = merge $a_attrs (dict "class" "path-node") }}
+        {{- $li_attrs = merge $li_attrs (dict "class" "path-node") }}
+        {{- $pathNode = .}}
+        {{- $pathNodeLineNum = $lineNum }}
       {{- end }}
 
       {{/* Is root node? */}}
@@ -69,14 +78,14 @@ Renders the tree of contents.
       </li>
     {{- end }}
   </ul>
-  
+
   {{/* children */}}
-  {{- if $pathnode }}
-    {{- if $pathnode.Children }}
-      {{- with $pathnode.Children }}
-        
-          {{- partial "toc-walk.html" (dict "page" $page "menuEntries" . "isRoot" false) }}
-        
+  {{- if $pathNode }}
+    {{- if $pathNode.Children }}
+      {{- with $pathNode.Children }}
+
+          {{- partial "toc-walk.html" (dict "page" $page "menuEntries" . "isRoot" false "parentNodeLineNum" $pathNodeLineNum) }}
+
       {{- end }}
     {{- end }}
   {{- end }}
