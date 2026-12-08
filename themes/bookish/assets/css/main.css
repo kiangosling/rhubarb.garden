@@ -141,8 +141,8 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     bottom: 0;
     width: 1px;
     background: var(--fg);
-    top: 0.6rem;
-    bottom: 0.6rem;
+    top: 0.64rem;
+    bottom: 0.64rem;
 }
 
 /* This creates a little horizontal line from each node to the vertical line to the left of the column */
