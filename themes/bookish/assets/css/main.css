@@ -259,6 +259,15 @@ th, td {
   border: 1pt solid var(--fg);
 }
 
+/* Clear table is just an even division of space*/
+.clear-table td {
+    border: none;
+}
+
+.clear-table th {
+    display: none;
+}
+
 /*QA table in RE-Thesis*/
 #re-thesis-bg-tbl {
     table-layout: fixed;
