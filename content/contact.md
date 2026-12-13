@@ -1,6 +1,6 @@
 ---
 title: contact
-draft: false
+draft: true
 menus:
     main:
         parent: root
