@@ -1,6 +1,6 @@
 ---
 title: Last Exit to Brooklyn
-draft: false
+draft: true
 menus:
     main:
         parent: book reviews
