@@ -263,27 +263,29 @@ td img {
     max-width: 100%;
 }
 
-/* Clear table is just an even division of space*/
-.clear-table {
-    table-layout: fixed;
-    max-width: 100%;
+/* Shortcode for floating image with text wrap */
+.float-right,
+.float-left {
+  width: var(--w, 40%);
+  margin-top: 0.25rem;
+}
+.float-right { float: right; margin-left: 1.5rem; margin-right: 0; margin-bottom: 1rem; }
+.float-left  { float: left;  margin-right: 1.5rem; margin-left: 0; margin-bottom: 1rem; }
+
+.float-right img,
+.float-left img { max-width: 100%; height: auto; display: block; }
+
+/* stop floating on narrow screens */
+@media (max-width: 640px) {
+  .float-right, .float-left {
+    float: none;
     width: 100%;
+    margin: 1rem 0;
+  }
 }
 
-.clear-table td {
-    border: none;
-    padding: 0px;
-}
-
-.clear-table th {
-    visibility: collapse;
-}
-
-.clear-table th:nth-child(1),
-.clear-table td:nth-child(1) { width: 60%; padding-right: 1em;}
-.clear-table th:nth-child(2),
-.clear-table td:nth-child(2) { width: 40%; padding-left: 1em;}
-
+/* optional: don't let headings wrap beside the image */
+h2, h3 { clear: both; }
 
 /*QA table in RE-Thesis*/
 #re-thesis-bg-tbl {
