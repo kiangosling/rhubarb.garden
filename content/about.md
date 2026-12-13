@@ -13,10 +13,8 @@ This is the personal website of {{< boldred >}}Kian Gosling{{< /boldred >}} (me)
 
 I'm primarily a programmer/computer person specializing in systems, currently pursuing a Master's degree at the {{< boldred >}}Hasso Plattner Institute{{< /boldred >}} near {{< boldred >}}Berlin, Germany{{< /boldred >}}. 
 
+I'm currently trying to broaden my experience in systems programming by getting more experience working in {{< boldred >}}userland{{< /boldred >}}, as well as with general software development practices. Some languages I'm working on picking up at the moment are {{< boldred >}}Rust{{< /boldred >}} and {{< boldred >}}Go{{< /boldred >}}. If you are interested, you can view my CV [here]().
+
+I also spend a good amount of time thinking about computer technology from a {{< boldred >}}human-centric{{< /boldred >}} perspective. Some of my thoughts I end up putting into words and sharing here. I'm not sure how original or insightful any of it is, so I'm always open to suggestions for {{< boldred >}}further reading{{< /boldred >}}. :)
+
 Please take your time looking around, and feel free to reach out with any comments, inquiries, or encouragement. You can shoot me an email at xxxx.
-
-As an undergraduate, I was most interested in {{< boldred >}}operating systems{{< /boldred >}} and {{< boldred >}}bare-metal systems{{< /boldred >}}. I'm currently trying to broaden my experience in this area by getting more experience working on {{< boldred >}}userland systems programming{{< /boldred >}}, as well as general software development practices. Some languages I'm working on picking up at the moment are {{< boldred >}}Rust{{< /boldred >}} and {{< boldred >}}Go{{< /boldred >}}.
-
-If you are interested, you can view my CV [here]().
-
-I also spend a good amount of time thinking about computer technology from a {{< boldred >}}human-centric{{< /boldred >}} perspective. Some of my thoughts I end up putting into words and sharing here. I'm not sure how original or insightful any of it is since I don't always have a background in the things I'm talking about, so I'm always open to suggestions for {{< boldred >}}further reading{{< /boldred >}}. :)
