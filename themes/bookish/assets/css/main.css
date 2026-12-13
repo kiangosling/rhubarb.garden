@@ -6,7 +6,7 @@
     --red: #9a0000;
 
     /* widths */
-    --column-padding: 5rem;
+    --column-padding: 4.5rem;
 }
 
 @font-face {
@@ -259,14 +259,31 @@ th, td {
   border: 1pt solid var(--fg);
 }
 
+td img {
+    max-width: 100%;
+}
+
 /* Clear table is just an even division of space*/
+.clear-table {
+    table-layout: fixed;
+    max-width: 100%;
+    width: 100%;
+}
+
 .clear-table td {
     border: none;
+    padding: 0px;
 }
 
 .clear-table th {
-    display: none;
+    visibility: collapse;
 }
+
+.clear-table th:nth-child(1),
+.clear-table td:nth-child(1) { width: 60%; padding-right: 1em;}
+.clear-table th:nth-child(2),
+.clear-table td:nth-child(2) { width: 40%; padding-left: 1em;}
+
 
 /*QA table in RE-Thesis*/
 #re-thesis-bg-tbl {
