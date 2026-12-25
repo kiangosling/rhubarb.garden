@@ -7,8 +7,3 @@ theme = 'bookish'
 [markup.goldmark.parser.attribute]
 block = true
 title = true   # default; allows attributes on headings
-
-# images
-[[module.mounts]]
-source = 'images'
-target = 'static/images'
