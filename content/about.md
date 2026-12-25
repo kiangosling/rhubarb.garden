@@ -9,7 +9,9 @@ menus:
 
 {{< float >}}
 {{< figure src="/img/pond_pfp.jpg" alt="A pond" >}}
-{{< widebox boxtitle="links + downloads" borderstyle="dotted" >}}[CV](/files/CV.pdf){{< /widebox >}}
+{{< widebox boxtitle="links + downloads" borderstyle="dotted" >}}
+[󰥥 CV](/files/CV.pdf)
+{{< /widebox >}}
 {{< /float >}}
 
 This is the personal website of {{< boldred >}}Kian Gosling{{< /boldred >}} (me), and it's my preferred method of screaming into the void. I use this site as a place to publicly post about things that are interesting or important to me, and that I feel are structured and thought-through enough to share. 
