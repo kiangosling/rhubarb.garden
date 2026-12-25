@@ -1,5 +1,6 @@
 {{ $borderstyle := .Get "borderstyle" | default "solid" }}
 {{ $boxtitle := .Get "boxtitle" | default "untitled" }}
+{{ $color := .Get "color" | default "--(fg)" }}
 <div class="wide-box" style="--bs: {{ $borderstyle | safeCSS }}">
     <div class="box-title">{{ $boxtitle }}</div>
 

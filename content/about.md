@@ -9,8 +9,12 @@ menus:
 
 {{< float >}}
 {{< figure src="/img/pond_pfp.jpg" alt="A pond" >}}
-{{< widebox boxtitle="links + downloads" borderstyle="dotted" >}}
-[󰥥 CV](/files/CV.pdf)
+{{< widebox boxtitle="info + downloads" borderstyle="dotted" color="var(--red)">}}
+󰥥 [CV](/files/CV.pdf)
+
+󰇮 "roots" at this domain
+
+ Berlin, DE
 {{< /widebox >}}
 {{< /float >}}
 
@@ -22,4 +26,4 @@ I'm currently trying to broaden my experience in systems programming by getting 
 
 I also spend a good amount of time thinking about computer technology from a {{< boldred >}}human-centric{{< /boldred >}} perspective. Some of my thoughts I end up putting into words and sharing here. I'm not sure how original or insightful any of it is, so I'm always open to suggestions for {{< boldred >}}further reading{{< /boldred >}}. :)
 
-Please take your time looking around, and feel free to reach out with any comments, inquiries, or encouragement. You can shoot me an email at xxxx.
+Please take your time looking around, and feel free to reach out with any comments, inquiries, or encouragement.

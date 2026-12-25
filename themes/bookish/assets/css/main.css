@@ -37,6 +37,19 @@
     font-style: italic;
 }
 
+@font-face {
+    font-family: "Hack Nerd Font";
+    src: url(../fonts/hack-nf/HackNerdFont-Bold.ttf);
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: "Hack Nerd Font";
+    src: url(../fonts/hack-nf/HackNerdFont-BoldItalic.ttf);
+    font-style: italic;
+    font-weight: bold;
+}
+
 body {
    margin: 0px auto;
    max-width: 800px;
@@ -91,9 +104,14 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     width: auto;
     height: auto;
     font-family: "Hack Nerd Font";
-    line-height: 100%;
+
     font-size: 12pt;
 }
+
+.wide-box p {
+    margin-top: 0.4rem;
+    margin-bottom: 0rem;
+    line-height: 120%;}
 
 .toc {
     margin-top: 2.5rem;
@@ -109,6 +127,7 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     padding: 0 0.4rem;
     font-style: italic;
     font-size: 11pt;
+    line-height: 100%;
 }
 
 .nav-tree {
@@ -231,9 +250,12 @@ p.drop-cap:first-child:first-letter {
 }
 
 /* wine red emphasis */
-.red-em {
-    color: var(--red);
+.em {
     font-weight: bold;
+}
+
+.red {
+    color: var(--red);
 }
 
 .dinkus {
