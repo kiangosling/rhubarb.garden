@@ -99,7 +99,7 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     border-width: 1px;
     border-style: var(--bs, solid);
     border-color: var(--fg);
-    margin-top: 1rem;
+    margin-top: 1.5rem;
     padding: 1rem;
     width: auto;
     height: auto;
