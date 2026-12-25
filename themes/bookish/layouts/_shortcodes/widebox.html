@@ -1,0 +1,8 @@
+{{ $borderstyle := .Get "borderstyle" | default "solid" }}
+{{ $boxtitle := .Get "boxtitle" | default "untitled" }}
+<div class="wide-box" style="--bs: {{ $borderstyle | safeCSS }}">
+    <div class="box-title">{{ $boxtitle }}</div>
+
+    {{ .Inner | markdownify }}
+
+</div>

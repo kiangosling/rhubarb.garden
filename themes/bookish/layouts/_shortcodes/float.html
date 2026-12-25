@@ -1,6 +1,5 @@
 {{ $side := .Get "side" | default "right" }}
 {{ $width := .Get "width" | default "40%" }}
-<figure class="float-{{ $side }}" style="--w: {{ $width | safeCSS }}">
-  <img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}">
-  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
-</figure>
+<div class="float-{{ $side }}" style="--w: {{ $width | safeCSS }}">
+    {{ .Inner }}
+</div>

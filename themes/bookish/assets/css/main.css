@@ -94,15 +94,23 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     text-decoration: none;
 }
 
-.nav-tree-box {
+.wide-box {
     position: relative;
-    border: 1px solid var(--fg);
+    border-width: 1px;
+    border-style: var(--bs, solid);
+    border-color: var(--fg);
+    margin-top: 1rem;
+    padding: 1rem;
     width: auto;
     height: auto;
+    font-family: monospace;
+    line-height: 100%;
+    font-size: 12pt;
+}
+
+.toc {
     margin-top: 2.5rem;
     margin-bottom: 2.5rem;
-    padding: 1rem;
-    font-family: monospace;
     font-size: 11pt;
 }
 
@@ -113,6 +121,7 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     background: var(--bg);
     padding: 0 0.4rem;
     font-style: italic;
+    font-size: 11pt;
 }
 
 .nav-tree {
@@ -263,7 +272,7 @@ td img {
     max-width: 100%;
 }
 
-/* Shortcode for floating image with text wrap */
+/* Shortcode for floating div with text wrap */
 .float-right,
 .float-left {
   width: var(--w, 40%);
@@ -274,6 +283,8 @@ td img {
 
 .float-right img,
 .float-left img { max-width: 100%; height: auto; display: block; }
+
+.float-right figure, .float-left figure { margin: 0; }
 
 /* stop floating on narrow screens */
 @media (max-width: 640px) {
