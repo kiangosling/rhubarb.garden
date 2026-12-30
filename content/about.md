@@ -7,14 +7,14 @@ menus:
         weight: 1
 ---
 
-{{< float >}}
+{{< float width="35%">}}
 {{< figure src="/img/pond_pfp.jpg" alt="A pond" >}}
-{{< widebox boxtitle="info + downloads" borderstyle="dotted" color="var(--red)">}}
-󰥥 [CV](/files/CV.pdf)
-
+{{< widebox boxtitle="info + downloads" borderstyle="dotted" >}}
 󰇮 "roots" at this domain
 
  Berlin, DE
+
+󰥥 [CV](/files/CV.pdf)
 {{< /widebox >}}
 {{< /float >}}
 

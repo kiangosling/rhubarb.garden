@@ -8,13 +8,13 @@ menus:
 
 # Homelab
 
-### Data Sovereignty is an Uphill Battle
+### Data Sovereignty is a Rigged Game
 
 ---
 
 ## Why?
 
-In early 2024, my level of concern about data privacy suddenly and inexplicably increased. Like everyone else, I had always felt uncomfortable with the knowledge that my every move online was being tracked, monitored, and used as a data point in an ever-expanding profile of myself, stored and replicated across Google's global cloud. Although Google wasn't presently using this profile for anything *too* nefarious (I use an ad-blocker anyway), I couldn't help but imagine what a highly accurate and personalized profile of myself could be used for in the future.
+In early 2024, I started thinking a lot more about the importance of digital privacy and sovereignty over one's own personal data. Like everyone else, I had always felt uncomfortable with the knowledge that my every move online was being tracked, monitored, and used as a data point in an ever-expanding profile of myself, stored and replicated across Google's global cloud. Although Google wasn't presently using this profile for anything *too* nefarious (I use an ad-blocker anyway), I couldn't help but imagine what a highly accurate and personalized profile of myself could be used for in the future.
 
 For this reason, I began divesting from as many you-are-the-product platforms and services as I could bear, most of which belonged to Google. Although most of their products could be replaced pretty easily with drop-in paid or open-source alternatives, finding a cross-platform Google Photos replacement with similar indexing and tagging capabilities was a bit trickier. 
 

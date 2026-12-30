@@ -1,7 +1,7 @@
 :root {
     /* colors */
     --fg: #303030;
-    --bg: #f0eedc;
+    --bg: #faf9f0;
     /*--bg: #f8f5e9;*/
     --red: #9a0000;
 
@@ -99,7 +99,7 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
     border-width: 1px;
     border-style: var(--bs, solid);
     border-color: var(--fg);
-    margin-top: 1.5rem;
+    margin-top: 2rem;
     padding: 1rem;
     width: auto;
     height: auto;
@@ -109,9 +109,8 @@ a, a:visited, a:hover, a:active { /*Make all anchors the same color as text they
 }
 
 .wide-box p {
-    margin-top: 0.4rem;
-    margin-bottom: 0rem;
-    line-height: 120%;}
+    margin: 0;
+}
 
 .toc {
     margin-top: 2.5rem;
